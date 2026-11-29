@@ -1,171 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-07-11",
-      "repos": {
-        "anthropics/ClaudeForFoundationModels": {
-          "forks": 11,
-          "pushed_at": "2026-07-07T22:59:57Z",
-          "stars": 246
-        },
-        "anthropics/anthropic-cli": {
-          "forks": 80,
-          "pushed_at": "2026-07-10T18:48:58Z",
-          "stars": 570
-        },
-        "anthropics/anthropic-sdk-csharp": {
-          "forks": 97,
-          "pushed_at": "2026-07-10T16:35:44Z",
-          "stars": 306
-        },
-        "anthropics/anthropic-sdk-go": {
-          "forks": 195,
-          "pushed_at": "2026-07-10T17:59:30Z",
-          "stars": 1136
-        },
-        "anthropics/anthropic-sdk-java": {
-          "forks": 88,
-          "pushed_at": "2026-07-10T16:35:22Z",
-          "stars": 347
-        },
-        "anthropics/anthropic-sdk-python": {
-          "forks": 770,
-          "pushed_at": "2026-07-10T17:42:58Z",
-          "stars": 3729
-        },
-        "anthropics/anthropic-sdk-ruby": {
-          "forks": 64,
-          "pushed_at": "2026-07-10T16:35:57Z",
-          "stars": 356
-        },
-        "anthropics/anthropic-sdk-typescript": {
-          "forks": 369,
-          "pushed_at": "2026-07-10T17:12:39Z",
-          "stars": 2038
-        },
-        "anthropics/buffa": {
-          "forks": 74,
-          "pushed_at": "2026-07-10T16:14:54Z",
-          "stars": 835
-        },
-        "anthropics/claude-agent-sdk-python": {
-          "forks": 1159,
-          "pushed_at": "2026-07-11T01:05:54Z",
-          "stars": 7590
-        },
-        "anthropics/claude-agent-sdk-typescript": {
-          "forks": 199,
-          "pushed_at": "2026-07-11T00:51:58Z",
-          "stars": 1618
-        },
-        "anthropics/claude-ai-mcp": {
-          "forks": 59,
-          "pushed_at": "2026-06-08T08:48:05Z",
-          "stars": 382
-        },
-        "anthropics/claude-code": {
-          "forks": 22182,
-          "pushed_at": "2026-07-11T00:52:10Z",
-          "stars": 137359
-        },
-        "anthropics/claude-code-action": {
-          "forks": 1958,
-          "pushed_at": "2026-07-11T00:53:44Z",
-          "stars": 8325
-        },
-        "anthropics/claude-code-base-action": {
-          "forks": 610,
-          "pushed_at": "2026-07-11T00:52:53Z",
-          "stars": 901
-        },
-        "anthropics/claude-cookbooks": {
-          "forks": 5625,
-          "pushed_at": "2026-07-10T16:10:19Z",
-          "stars": 47602
-        },
-        "anthropics/claude-desktop-buddy": {
-          "forks": 414,
-          "pushed_at": "2026-04-16T23:25:07Z",
-          "stars": 2392
-        },
-        "anthropics/claude-for-legal": {
-          "forks": 1634,
-          "pushed_at": "2026-07-07T03:35:08Z",
-          "stars": 8706
-        },
-        "anthropics/claude-plugins-community": {
-          "forks": 68,
-          "pushed_at": "2026-07-10T19:03:36Z",
-          "stars": 274
-        },
-        "anthropics/claude-plugins-official": {
-          "forks": 3532,
-          "pushed_at": "2026-07-11T00:12:09Z",
-          "stars": 31962
-        },
-        "anthropics/claude-quickstarts": {
-          "forks": 2971,
-          "pushed_at": "2026-07-10T16:19:11Z",
-          "stars": 17209
-        },
-        "anthropics/cwc-long-running-agents": {
-          "forks": 52,
-          "pushed_at": "2026-05-13T00:54:43Z",
-          "stars": 484
-        },
-        "anthropics/cwc-workshops": {
-          "forks": 422,
-          "pushed_at": "2026-06-26T16:32:46Z",
-          "stars": 1394
-        },
-        "anthropics/defending-code-reference-harness": {
-          "forks": 516,
-          "pushed_at": "2026-07-07T15:08:22Z",
-          "stars": 6433
-        },
-        "anthropics/financial-services": {
-          "forks": 4911,
-          "pushed_at": "2026-06-26T21:55:15Z",
-          "stars": 33360
-        },
-        "anthropics/healthcare": {
-          "forks": 84,
-          "pushed_at": "2026-07-10T16:30:08Z",
-          "stars": 346
-        },
-        "anthropics/html-effectiveness": {
-          "forks": 26,
-          "pushed_at": "2026-07-03T17:37:46Z",
-          "stars": 258
-        },
-        "anthropics/jacobian-lens": {
-          "forks": 154,
-          "pushed_at": "2026-07-02T20:52:50Z",
-          "stars": 1068
-        },
-        "anthropics/knowledge-work-plugins": {
-          "forks": 2650,
-          "pushed_at": "2026-07-11T00:14:37Z",
-          "stars": 22527
-        },
-        "anthropics/launch-your-agent": {
-          "forks": 144,
-          "pushed_at": "2026-07-07T12:53:08Z",
-          "stars": 775
-        },
-        "anthropics/life-sciences": {
-          "forks": 99,
-          "pushed_at": "2026-05-08T16:54:54Z",
-          "stars": 522
-        },
-        "anthropics/skills": {
-          "forks": 18907,
-          "pushed_at": "2026-07-01T18:11:25Z",
-          "stars": 160180
-        }
-      }
-    },
-    {
       "date": "2026-07-12",
       "repos": {
         "anthropics/ClaudeForFoundationModels": {
@@ -24072,6 +23907,186 @@
           "forks": 23598,
           "pushed_at": "2026-11-16T14:22:50Z",
           "stars": 201613
+        },
+        "anthropics/uplifting-biomolecular-modeling": {
+          "forks": 67,
+          "pushed_at": "2026-11-24T05:10:01Z",
+          "stars": 396
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "repos": {
+        "anthropics/ClaudeForFoundationModels": {
+          "forks": 59,
+          "pushed_at": "2026-10-07T20:01:30Z",
+          "stars": 375
+        },
+        "anthropics/FlashProve": {
+          "forks": 126,
+          "pushed_at": "2026-10-30T21:00:23Z",
+          "stars": 1110
+        },
+        "anthropics/anthropic-cli": {
+          "forks": 132,
+          "pushed_at": "2026-11-24T21:18:07Z",
+          "stars": 750
+        },
+        "anthropics/anthropic-sdk-csharp": {
+          "forks": 122,
+          "pushed_at": "2026-11-24T21:02:01Z",
+          "stars": 348
+        },
+        "anthropics/anthropic-sdk-go": {
+          "forks": 221,
+          "pushed_at": "2026-11-24T21:00:44Z",
+          "stars": 1253
+        },
+        "anthropics/anthropic-sdk-java": {
+          "forks": 108,
+          "pushed_at": "2026-11-24T21:00:51Z",
+          "stars": 391
+        },
+        "anthropics/anthropic-sdk-python": {
+          "forks": 922,
+          "pushed_at": "2026-11-24T21:00:57Z",
+          "stars": 4120
+        },
+        "anthropics/anthropic-sdk-ruby": {
+          "forks": 81,
+          "pushed_at": "2026-11-24T21:01:25Z",
+          "stars": 378
+        },
+        "anthropics/anthropic-sdk-typescript": {
+          "forks": 439,
+          "pushed_at": "2026-11-24T21:01:01Z",
+          "stars": 2196
+        },
+        "anthropics/buffa": {
+          "forks": 134,
+          "pushed_at": "2026-11-27T20:34:56Z",
+          "stars": 955
+        },
+        "anthropics/claude-agent-sdk-python": {
+          "forks": 1469,
+          "pushed_at": "2026-11-25T02:22:25Z",
+          "stars": 8666
+        },
+        "anthropics/claude-agent-sdk-typescript": {
+          "forks": 259,
+          "pushed_at": "2026-11-25T01:31:47Z",
+          "stars": 1912
+        },
+        "anthropics/claude-code": {
+          "forks": 25091,
+          "pushed_at": "2026-11-29T03:12:41Z",
+          "stars": 157440
+        },
+        "anthropics/claude-code-action": {
+          "forks": 2309,
+          "pushed_at": "2026-11-25T01:35:24Z",
+          "stars": 10124
+        },
+        "anthropics/claude-code-base-action": {
+          "forks": 601,
+          "pushed_at": "2026-11-25T01:33:33Z",
+          "stars": 1070
+        },
+        "anthropics/claude-code-playground": {
+          "forks": 166,
+          "pushed_at": "2026-11-06T09:40:30Z",
+          "stars": 1056
+        },
+        "anthropics/claude-cookbooks": {
+          "forks": 6750,
+          "pushed_at": "2026-11-20T22:16:45Z",
+          "stars": 55397
+        },
+        "anthropics/claude-plugins-community": {
+          "forks": 374,
+          "pushed_at": "2026-11-23T07:01:02Z",
+          "stars": 4968
+        },
+        "anthropics/claude-plugins-official": {
+          "forks": 5107,
+          "pushed_at": "2026-11-28T07:28:52Z",
+          "stars": 48596
+        },
+        "anthropics/claude-quickstarts": {
+          "forks": 3572,
+          "pushed_at": "2026-11-06T19:37:57Z",
+          "stars": 21433
+        },
+        "anthropics/commerce-agents": {
+          "forks": 733,
+          "pushed_at": "2026-11-24T01:35:22Z",
+          "stars": 3543
+        },
+        "anthropics/cwc-workshops": {
+          "forks": 743,
+          "pushed_at": "2026-11-04T18:53:17Z",
+          "stars": 2380
+        },
+        "anthropics/fermats-last-theorem": {
+          "forks": 121,
+          "pushed_at": "2026-09-24T14:06:42Z",
+          "stars": 1340
+        },
+        "anthropics/financial-services": {
+          "forks": 5802,
+          "pushed_at": "2026-11-12T19:13:59Z",
+          "stars": 41577
+        },
+        "anthropics/formal-math": {
+          "forks": 152,
+          "pushed_at": "2026-11-27T13:51:17Z",
+          "stars": 1136
+        },
+        "anthropics/healthcare": {
+          "forks": 124,
+          "pushed_at": "2026-11-20T22:37:36Z",
+          "stars": 464
+        },
+        "anthropics/k12-teacher-skills": {
+          "forks": 116,
+          "pushed_at": "2026-11-21T13:49:16Z",
+          "stars": 650
+        },
+        "anthropics/knowledge-work-plugins": {
+          "forks": 4147,
+          "pushed_at": "2026-11-26T07:28:03Z",
+          "stars": 37281
+        },
+        "anthropics/launch-your-agent": {
+          "forks": 295,
+          "pushed_at": "2026-09-23T07:36:41Z",
+          "stars": 1463
+        },
+        "anthropics/life-sciences": {
+          "forks": 122,
+          "pushed_at": "2026-11-20T22:16:50Z",
+          "stars": 660
+        },
+        "anthropics/oss-scanner": {
+          "forks": 1239,
+          "pushed_at": "2026-11-29T00:59:05Z",
+          "stars": 1881
+        },
+        "anthropics/sandbox-runtime": {
+          "forks": 670,
+          "pushed_at": "2026-11-13T02:21:12Z",
+          "stars": 7324
+        },
+        "anthropics/single-agent-loop-kit": {
+          "forks": 55,
+          "pushed_at": "2026-10-21T13:14:57Z",
+          "stars": 610
+        },
+        "anthropics/skills": {
+          "forks": 23642,
+          "pushed_at": "2026-11-16T14:22:50Z",
+          "stars": 202023
         },
         "anthropics/uplifting-biomolecular-modeling": {
           "forks": 67,
