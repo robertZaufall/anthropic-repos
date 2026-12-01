@@ -33,6 +33,7 @@ import sys
 import time
 import unicodedata
 from typing import Any
+from http.client import RemoteDisconnected
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -336,7 +337,7 @@ class GitHubClient:
                     continue
                 detail = exc.read().decode("utf-8", errors="replace")[:300]
                 raise RuntimeError(f"GitHub API failed for {url}: HTTP {exc.code}: {detail}") from exc
-            except URLError as exc:
+            except (RemoteDisconnected, URLError, TimeoutError) as exc:
                 if attempt < 3:
                     time.sleep(2 * (attempt + 1))
                     continue
