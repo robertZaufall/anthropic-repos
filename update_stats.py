@@ -733,6 +733,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
             "desktop-buddy",
             "commerce-agents",
             "commerce",
+            # Evidence 2026-12-11: claude-for-financial-advisors is a Cowork
+            # plugin with financial-advisor workflows (sibling of the
+            # financial-services and legal solutions); generic "plugin"
+            # wording pulled it into Skills & Plugins.
+            "financial-advisors",
         ),
         "systems-protocols": (
             "buffa",
