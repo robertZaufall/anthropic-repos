@@ -260,6 +260,8 @@ CLUSTERS: tuple[Cluster, ...] = (
             # zero-knowledge proofs of AI inference (Lean 4 soundness proof);
             # it fell to the Claude Code default bucket.
             "zero-knowledge",
+            "dependently-typed",
+            "verification",
         ),
     ),
 )
@@ -749,6 +751,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
             # enrollment repo (empty description) fell to SDKs via "python" only.
             "oss-scanner",
             "protobuf",
+            # Evidence 2026-12-19: rattle (empty description) is a Rust-like
+            # dependently-typed language research preview for end-to-end
+            # verification; generic README wording pulled it into Cookbooks.
+            "rattle",
             "sandbox-runtime",
             "uplifting-biomolecular-modeling",
             "zero-copy",
