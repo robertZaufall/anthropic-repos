@@ -746,6 +746,12 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
             "connect-rust",
             "connectrpc",
             "formal-math",
+            # Evidence 2026-12-25: FlashProve (zero-knowledge proofs of AI
+            # inference) was reclassified to Research on 2026-11-05 via the
+            # "zero-knowledge" keyword, but the FlashProve 2 README (0.20.0,
+            # 2026-12-18) added Install/API signals that outscored it and moved
+            # it back into SDKs, APIs & CLIs from the 2026-12-19 refresh on.
+            "flashprove",
             "jacobian-lens",
             # Evidence 2026-10-10: OSS Scanner security-vulnerability scanning service
             # enrollment repo (empty description) fell to SDKs via "python" only.
